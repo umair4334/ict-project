@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="first.css">
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a href="index.html">Home (DOM Tasks)</a>
+    <a href="second.html">DOM Practice</a>
+    <a href="calculator.html">Calculator</a>
+    <a href="contact.html" class="active">Contact Form</a>
+    <a href="display.php">Saved Records</a>
+  </nav>
+
+  <section class="card">
+    <h2>Contact Us: Register User</h2>
+
+    <form action="insert.php" method="post" onsubmit="return validateForm()">
+      <label for="id">ID (Number):</label>
+      <input type="number" id="id" name="id" min="1" required>
+      <span class="error" id="idError"></span>
+
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" minlength="3" maxlength="100" required>
+      <span class="error" id="nameError"></span>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" maxlength="100" required>
+      <span class="error" id="emailError"></span>
+
+      <label for="phone">Phone (11 digits starting with 03):</label>
+      <input type="tel" id="phone" name="phone" pattern="03[0-9]{9}" placeholder="03XXXXXXXXX" required>
+      <span class="error" id="phoneError"></span>
+
+      <div class="btn-row">
+        <input type="submit" value="Submit">
+      </div>
+    </form>
+  </section>
+
+  <script src="validate.js"></script>
+</body>
+</html>
