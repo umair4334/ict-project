@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICT Lab 11 — JavaScript &amp; DOM Practice</title>
+  <link rel="stylesheet" href="first.css">
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a href="index.html" class="active">Home (DOM Tasks)</a>
+    <a href="second.html">DOM Practice</a>
+    <a href="calculator.html">Calculator</a>
+    <a href="contact.html">Contact Form</a>
+    <a href="display.php">Saved Records</a>
+  </nav>
+
+  <!-- Task 1, Task 2 & Task 3: Select, Change Content, Change Style -->
+  <section class="card">
+    <h1 id="mainHeading">JavaScript DOM Practice</h1>
+    <p class="description">This is original paragraph.</p>
+  </section>
+
+  <!-- Task 6: Button Click Event -->
+  <section class="card">
+    <h2>Task 6 — Button Click Event</h2>
+    <button id="changeBtn" type="button">Change Text</button>
+    <p id="textBox">Before click</p>
+  </section>
+
+  <!-- Task 7: Show / Hide Paragraph -->
+  <section class="card">
+    <h2>Task 7 — Show / Hide Paragraph</h2>
+    <button id="hideBtn" type="button">Hide</button>
+    <button id="showBtn" type="button">Show</button>
+    <p id="demoPara">This paragraph can be hidden and shown using JavaScript.</p>
+  </section>
+
+  <!-- Task 8: Own Example (DOM selection + function + event + style change) -->
+  <section class="card">
+    <h2>Task 8 — Interactive Theme Toggle</h2>
+    <button id="bgBtn" type="button">Toggle Background Color</button>
+    <p id="bgStatus">Current background: Default</p>
+  </section>
+
+  <!-- Bonus: Change Image on Button Click -->
+  <section class="card">
+    <h2>Bonus — Change Image</h2>
+    <img id="myImg" src="img1.jpg" width="200" alt="Sample lab image">
+    <div class="btn-row">
+      <button id="imgBtn" type="button">Change Image</button>
+    </div>
+  </section>
+
+  <!-- Section 11.1.4 & 11.1.7 Reference Elements -->
+  <section class="card">
+    <h2>Console &amp; Event Reference</h2>
+    <p class="msg">Open Browser Developer Tools (F12 &rarr; Console) to view JS basics, Task 1 selection, Task 4 &amp; Task 5 function outputs.</p>
+    <button id="btn" type="button">Click Me</button>
+    <p id="result"></p>
+  </section>
+
+  <script src="first.js"></script>
+</body>
+</html>

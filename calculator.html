@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="first.css">
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a href="index.html">Home (DOM Tasks)</a>
+    <a href="second.html">DOM Practice</a>
+    <a href="calculator.html" class="active">Calculator</a>
+    <a href="contact.html">Contact Form</a>
+    <a href="display.php">Saved Records</a>
+  </nav>
+
+  <section class="card">
+    <h2>Simple Calculator</h2>
+
+    <div class="calc-row">
+      <input type="number" id="num1" placeholder="First number" step="any">
+      <select id="op" aria-label="Operation">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+        <option value="%">%</option>
+        <option value="**">**</option>
+      </select>
+      <input type="number" id="num2" placeholder="Second number" step="any">
+    </div>
+
+    <div class="btn-row">
+      <button id="calcBtn" type="button">Calculate</button>
+      <button id="clearBtn" type="button" class="secondary">Clear</button>
+    </div>
+
+    <p id="result"></p>
+  </section>
+
+  <script src="calculator.js"></script>
+</body>
+</html>

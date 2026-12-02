@@ -1,0 +1,170 @@
+/* ICT Lab 11 — Main Stylesheet (first.css) */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #222222;
+  margin: 0 auto;
+  padding: 20px;
+  max-width: 820px;
+  line-height: 1.5;
+}
+
+/* Navigation bar */
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  background-color: #1e3a8a;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.top-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.top-nav a:hover,
+.top-nav a.active {
+  background-color: #3b82f6;
+}
+
+/* Content cards */
+.card {
+  background-color: #ffffff;
+  padding: 18px 22px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 18px;
+}
+
+h1 {
+  color: #1e3a8a;
+  margin-top: 0;
+}
+
+h2 {
+  color: #1e3a8a;
+  margin-top: 0;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 6px;
+  font-size: 18px;
+}
+
+.description {
+  font-size: 16px;
+  color: #444444;
+}
+
+.msg {
+  color: #374151;
+  font-size: 14px;
+}
+
+/* Buttons */
+button,
+input[type="submit"] {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #1e3a8a;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  background-color: #16296b;
+}
+
+button.secondary {
+  background-color: #6b7280;
+}
+
+button.secondary:hover {
+  background-color: #4b5563;
+}
+
+.btn-row {
+  margin-top: 12px;
+}
+
+/* Bonus image */
+#myImg {
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  display: block;
+}
+
+/* Form & validation styles (used by contact.html and calculator.html) */
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="tel"],
+select {
+  width: 100%;
+  padding: 9px 11px;
+  margin-top: 5px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #1e3a8a;
+  box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.15);
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+  display: block;
+  min-height: 18px;
+  margin-top: 4px;
+}
+
+.calc-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.calc-row input {
+  flex: 1 1 160px;
+  margin-top: 0;
+}
+
+.calc-row select {
+  width: 80px;
+  margin-top: 0;
+}
+
+#result {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 14px;
+}

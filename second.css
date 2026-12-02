@@ -1,0 +1,28 @@
+/* ICT Lab 11 — second.css (with lab corrections applied) */
+
+#heading1 {                    /* # selects one id */
+  color: whitesmoke;
+  background-color: blue;
+}
+
+.hl2 {                         /* . selects a class */
+  color: cadetblue;
+}
+
+div {                          /* a plain name selects a tag */
+  height: 180px;
+  width: 180px;
+  border: 5px double black;
+  margin: 2px;
+  padding: 6px;
+  text-align: left;
+  background-color: cadetblue;
+}
+
+.heading {
+  color: white;
+  background-color: black;
+  text-align: center;
+  text-decoration: underline wavy;
+  text-shadow: 2px 2px 4px gray;
+}
